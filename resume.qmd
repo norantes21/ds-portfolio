@@ -1,89 +1,69 @@
 ---
-layout: cv
-title: Isaac Newtons's CV
+title: "Nelson Orantes"
+subtitle: "Resume"
+toc: false
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:norantes515@yahoo.com">norantes515@yahoo.com</a>
+| <a href="https://www.linkedin.com/in/nelson-orantes">LinkedIn</a>
 </div>
-
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Anticipated: April 2027`
+__Bachelor of Science in Accounting__, Brigham Young University – Idaho, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+- GPA: 3.65 | Major GPA: 3.8
+- Senior Year
 
-- Sizar
+`September – December 2026`
+__Business Strategy Consultant – KFC (Yum! Brands)__, BYU–Idaho, BUS 499 Business Strategy, Rexburg, ID
 
-`1667 - death`
-__Trinity College, Cambridge__
+Member of a 5-person team that developed a business strategy for KFC (Yum! Brands) through competitor, industry, and customer research.
 
-- Fellow
+- Organized team meetings, scheduling, hosting, and recording them to keep milestones on track
+- Analyzed competitors Church's Texas Chicken and Chipotle using financial analysis, Five Forces, disruption theory, and RPP
+- Synthesized Jobs-To-Be-Done interviews from Popeyes and Costco deli customers to uncover unmet needs
+- Helped recommend a uniform menu and standardized franchise operations
 
+`September 2024 – Present`
+__Student Accounting Society (SAS) Mentor Officer__, BYU–Idaho, Rexburg, ID
 
+- Created a new mentorship program for the Student Accounting Society
+- Mentor fellow accounting students and build relationships with professors
+- Develop leadership skills by organizing and guiding society mentorship efforts
 
-## Awards
+## Work Experience
 
-`2012`
-President, *Royal Society*, London, UK
+`August 2025 – Present`
+__MTC In-Field Mentor__, The Church of Jesus Christ of Latter-day Saints, Worldwide – Remote
 
-Associate, *French Academy of Science*, Paris, France
+- Train and counsel 25+ new missionaries and their trainers each week through remote sessions
+- Collaborate with a 10-person mentor team to improve training for missionaries worldwide
+- Design and lead group trainings that strengthen volunteers' skills
+- Use Microsoft Office and virtual meeting tools to plan and deliver trainings
 
+`January – April 2026`
+__Intern – International Tax Services__, RSM US LLP, Dallas, TX
 
+- Prepared 30+ international tax returns for foreign and multinational entities as lead preparer
+- Practiced the 5C's (Courageous, Caring, Critical Thinking, Curious, Communication) in client work
+- Met busy-season filing deadlines in a public accounting firm
 
-## Publications
+`July 2024 – January 2026`
+__Driving School Instructor__, Ace Driving and Traffic School Inc., San Bernardino County, CA
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+- Gave students constructive feedback to improve their driving skills
+- Taught safe driving habits and traffic laws
+- Prepared students to pass their driving tests
 
-### Journals
+## Volunteer Experience
 
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
+`April 2022 – March 2024`
+__Full-Time Missionary__, The Church of Jesus Christ of Latter-day Saints, Querétaro, México
 
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
-
-
-<!-- ### Footer
-
-Last updated: May 2013 -->
+- Led conferences of 150+ missionaries and gave one-on-one trainings on traveling assignments
+- Worked 60+ hour weeks on a strict daily schedule
+- Helped others set and keep commitments by making specific plans
+- Held leadership positions working closely with the Mission President

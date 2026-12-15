@@ -1,10 +1,8 @@
 ---
-title: "about me"
-subtitle: "my data science portfolio"
-# use quarto markdown to 
+title: "About Me"
+subtitle: "Nelson Orantes – Data Science Portfolio"
 ---
 
-# Title 1 Header
-## Title 2 Header
+I'm an accounting student at Brigham Young University – Idaho (B.S. in Accounting, anticipated April 2027) with experience in international tax, business strategy, and leading and training teams.
 
-[MarkDown Basics](https://quarto.org/docs/authoring/markdown-basics.html#links-images)
+This site collects my data science work done outside of class. See [My Resume](resume.qmd) for my full background, or connect with me on [LinkedIn](https://www.linkedin.com/in/nelson-orantes).
